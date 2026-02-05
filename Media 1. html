@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Media in html
+</title>
+</head>
+<body>
+<h1>This is how you add an image.</h1>
+<img src="Mustang Shelby.jpg" alt="It is a Mustang Shelby car">
+<h2>This how you a YouTube video</h2>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/DVEgZdWS8Kk?si=92wLflhVU1ih0o4F" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<h1>This is how you add a video</h1>
+<video src="3066410-uhd_4096_2160_24fps.mp4" width="400" height="400" controls></video>
+</body>
+</html>
